@@ -19,11 +19,9 @@ A gamified study app for Android: daily goals, streaks, a Pomodoro-style timer, 
 
 ## Download
 
-The latest APK is on the [Releases](../../releases) page. The app is getting ready for Google Play; this page will link to it once it is there.
+There is no public download at the moment. The next version, 1.8, will be published here. The app is also getting ready for Google Play; this page will link to it once it is there.
 
-**When updating:** install the new APK over the old app, don't uninstall it first. Uninstalling also deletes your goals, streaks and coins.
-
-The source code is no longer published here. This repository only holds the description, screenshots and the latest APK.
+The source code is not published here. This repository only holds the description and screenshots.
 
 ## Features
 
@@ -80,11 +78,9 @@ Oyunlaştırılmış bir Android ders çalışma uygulaması: günlük hedefler,
 
 ### İndirme
 
-En son APK [Sürümler](../../releases) sayfasında. Uygulama Google Play'e hazırlanıyor; yayınlanınca bu sayfadan bağlantısı verilecek.
+Şu an herkese açık bir indirme yok. Sonraki sürüm 1.8 burada yayınlanacak. Uygulama Google Play'e de hazırlanıyor; yayınlanınca bu sayfadan bağlantısı verilecek.
 
-**Güncellerken:** Yeni APK'yı eski uygulamanın üzerine kur, önce silme. Silersen hedefler, seriler ve paralar da silinir.
-
-Kaynak kod artık burada yayınlanmıyor. Bu depoda yalnızca açıklama, ekran görüntüleri ve son APK var.
+Kaynak kod burada yayınlanmıyor. Bu depoda yalnızca açıklama ve ekran görüntüleri var.
 
 ### Özellikler
 
