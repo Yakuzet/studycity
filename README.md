@@ -1,3 +1,5 @@
+<sub><sup><i>AI copilot used</i></sup></sub>
+
 # StudyCity
 
 A gamified study app for Android: daily goals, streaks, a Pomodoro-style timer, a focus check system, a store and a village-building strategy game that only grows while you study. Available in 7 languages (Türkçe, English, Deutsch, Français, Русский, 日本語, 简体中文). Works in portrait and landscape and adapts to phones, foldables (e.g. Galaxy Z Fold), tablets and small PC windows (Phone Link).
